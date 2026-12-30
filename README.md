@@ -273,6 +273,18 @@ Numerous organizations frequently share their insights and expertise, encompassi
 </details>
 
 <details>
+  <summary>Depot</summary>
+
+### Blog Posts
+
+* [How we load tested Depot Metal before scaling up](https://depot.dev/blog/how-we-load-tested-depot-metal-before-scaling-up)
+* [How job fingerprints help us scale down faster](https://depot.dev/blog/how-job-fingerprints-help-us-scale-down-faster)
+* [We instrumented GitHub Actions. Here's what GitHub won't show you.](https://depot.dev/blog/we-instrumented-github-actions)
+* [From 13 minutes to 8 seconds: optimizing our log block worker](https://depot.dev/blog/optimizing-log-block-worker)
+
+</details>
+
+<details>
   <summary>Dream11</summary>
 
 ### Blog Posts
